@@ -1,27 +1,38 @@
-# personal-expense-and-tracker
-# Personal Expense Tracker & Smart Budget Dashboard
+# 💰 Personal Expense Tracker & Smart Budget Dashboard
 
-College project built in Python (Google Colab).
+A college project built in **Python** that helps track daily expenses, set category-wise budgets, and get smart insights through an interactive dashboard.
 
-## Features
-- Add / update / delete expenses (SQLite database)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/avishipanwar37-design/personal-expense-and-tracker/blob/main/Expense_Tracker_Dashboard.ipynb)
+
+## ✨ Features
+- Add, update and delete expenses (SQLite database)
 - Category-wise monthly budgets
-- Interactive charts (Plotly)
-- Smart alerts, month-end prediction, anomaly detection
+- Interactive charts: pie, bar, trend and daily spending (Plotly)
+- Smart alerts when budget is about to cross
+- Month-end spending prediction and next month forecast
+- Unusual expense detection (anomaly detection)
 - Auto-categorization and CSV bank statement import
 - Excel report export
 
-## Tech Stack
+## 🛠️ Tech Stack
 Python, SQLite, Pandas, NumPy, Plotly, ipywidgets
 
-## How to Run
-1. Click the "Open in Colab" badge below
-2. Run all cells (Runtime → Run all)
+## 🚀 How to Run
+1. Click the **Open in Colab** badge above
+2. In Colab, go to **Runtime → Run all**
+3. Scroll down to see the dashboard, charts and smart insights
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/expense-tracker-dashboard/blob/main/Expense_Tracker_Dashboard.ipynb)
+No setup needed. The database and sample data are created automatically.
 
-## Screenshots
+## 📁 Project Structure
+- `Expense_Tracker_Dashboard.ipynb` : main notebook
+- `requirements.txt` : libraries list
+- `screenshots/` : dashboard screenshots
 
+## 📸 Screenshots
+(Add your dashboard screenshots here)
 
-## Author
-avishipanwar37-design , ABES COLLEGE OF ENGINEERING
+## 👩‍💻 Author
+**Name:** AVISHI PANWAR
+**College:** ABES COLLEGE
+**GitHub:** [@avishipanwar37-design](https://github.com/avishipanwar37-design)
