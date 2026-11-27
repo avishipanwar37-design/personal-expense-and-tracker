@@ -21,7 +21,7 @@ Python, SQLite, Pandas, NumPy, Plotly, ipywidgets
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/expense-tracker-dashboard/blob/main/Expense_Tracker_Dashboard.ipynb)
 
 ## Screenshots
-(add here)
+
 
 ## Author
-Your Name, College Name
+avishipanwar37-design , ABES COLLEGE OF ENGINEERING
